@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS TECH SOLUTIONS| Crafting the Future of Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">CS TECH SOLUTIONS</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get a Quote</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h1>We Build Websites that Build Businesses</h1>
+                <p>Leveraging cutting-edge AI to create stunning, high-performance websites that convert visitors into customers.</p>
+                <a href="#portfolio" class="btn btn-secondary">See Our Work</a>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <h2>Our Services</h2>
+            <div class="service-cards">
+                <div class="card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Web Design & UI/UX</h3>
+                    <p>Intuitive, beautiful, and user-centric designs that provide a seamless user experience.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Clean, efficient, and scalable code using the latest web technologies for robust performance.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI Integration</h3>
+                    <p>Enhance your website with AI-powered chatbots, analytics, and personalization engines.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>SEO & Marketing</h3>
+                    <p>Boost your online visibility and drive organic traffic with our expert SEO strategies.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <div class="container">
+                <h2>Our Recent Work</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1559028006-44d5a2b71da8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDN8fHdlYiUyMGRlc2lnbnxlbnwwfHx8fDE2ODAwMDY4ODk&ixlib=rb-4.0.3&q=80&w=400" alt="Portfolio Image 1">
+                        <div class="overlay"><h3>Project Alpha</h3></div>
+                    </div>
+                     <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1542744095-291d1f67b221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDEwfHx3ZWIlMjBkZXNpZ258ZW58MHx8fHwxNjgwMDA2ODg5&ixlib=rb-4.0.3&q=80&w=400" alt="Portfolio Image 2">
+                        <div class="overlay"><h3>Project Beta</h3></div>
+                    </div>
+                     <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1600693512271-1e23c3ab1593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDI3fHx3ZWIlMjBkZXNpZ258ZW58MHx8fHwxNjgwMDA2ODg5&ixlib=rb-4.0.3&q=80&w=400" alt="Portfolio Image 3">
+                        <div class="overlay"><h3>Project Gamma</h3></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p>We are a passionate team of designers, developers, and AI enthusiasts dedicated to helping businesses succeed online. Our fusion of creative design and intelligent technology sets us apart, allowing us to deliver solutions that are not just visually appealing but also strategically effective.</p>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? We'd love to hear about it.</p>
+                <form class="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AI-Design. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            <h3>AI Assistant</h3>
+            <button id="close-chatbot-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+            <div class="bot-message">Hello! How can I help you today?</div>
+        </div>
+        <form id="chatbot-input-form">
+            <input type="text" id="chatbot-input" placeholder="Ask a question..." autocomplete="off">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+    <button id="chatbot-toggle-btn">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
